@@ -1,4 +1,4 @@
-This directory  provides code to extract ZTF optical light curves from Infra-Red Science Archive (IRSA/NASA). 
+This directory  provides code to extract ZTF light curves from Infra-Red Science Archive (IRSA/NASA). 
 
 ## Folder/Files details
 
