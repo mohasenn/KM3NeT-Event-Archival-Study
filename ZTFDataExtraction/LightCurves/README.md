@@ -1,4 +1,4 @@
-`ExtractLightCurve.ipynb` -> Provide the ZTF source list in cell 2, under the variable (`CAT_FILE`) 
+`ExtractLightCurve.ipynb` -> Provide the ZTF source list in cell 2, under the variable (`SOURCE_LIST`) 
   * Note that the catalogue file should be obtained from `Source_Catalogue` folder
   * The notebook creates or updates the a log file (inside `log/`) showing the status of the light curve extraction
 
